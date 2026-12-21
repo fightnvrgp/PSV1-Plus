@@ -84,6 +84,7 @@ python3 packer/build_patch_runtime.py \
 
 ## 免责声明 & 致谢
 
-- 本项目仅供技术研究与个人实验使用，作者不对任何设备损坏、数据丢失或意外故障承担责任。
+- 特别感谢 **[@WinHGGG](https://github.com/WinHGGG)**：为本项目提供了大量宝贵帮助，并为 Canon PowerShot V1 社区贡献了许多非常实用的开源项目与技术探索。
 - 配套 BootDisk 标志工具：[fightnvrgp/PSV1-Unlock-Flash-Sync](https://github.com/fightnvrgp/PSV1-Unlock-Flash-Sync)
+- 本项目仅供技术研究与个人实验使用，作者不对任何设备损坏、数据丢失或意外故障承担责任。
 - 许可证：[MIT License](LICENSE)
