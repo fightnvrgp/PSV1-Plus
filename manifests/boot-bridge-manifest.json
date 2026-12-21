@@ -1,0 +1,122 @@
+{
+  "status": "psv1-boot-bridge-image",
+  "layout_mode": "compact",
+  "camif_mode": "rom-copy",
+  "camera": "Canon PowerShot V1",
+  "firmware": "1.2.0 (PSV11200)",
+  "architecture": "ARMv7-R Thumb-2",
+  "load_base": "0x800000",
+  "bootable": {
+    "file": "<memory>",
+    "bytes": 32337880,
+    "sha256": "58097befd263633eae88b9d3675c6da6f8bd2d8e8ce69376137fcd2c00117640",
+    "rom_base": "0xe0100000",
+    "prologue_bytes": 568,
+    "prologue_xor_ror13_hash": "0xff5f1d1"
+  },
+  "camif": {
+    "mode": "rom-copy",
+    "file": "<memory>",
+    "bytes": 353540,
+    "sha256": "011ee7d740358be79ba35292787037b0ac8b3fe421a36681d8aaaaac98aff626",
+    "sections": [
+      {
+        "index": 0,
+        "raw_addr": "0xbf800000",
+        "phys_addr": "0x3f800000",
+        "size": 400,
+        "cmif_offset": "0x40",
+        "mode": "ignored",
+        "file_offset": null,
+        "rom_source": null
+      },
+      {
+        "index": 1,
+        "raw_addr": "0x1029000",
+        "phys_addr": "0x1029000",
+        "size": 114600,
+        "cmif_offset": "0x1d0",
+        "mode": "rom-copy",
+        "file_offset": null,
+        "rom_source": "0xe3e401d0"
+      },
+      {
+        "index": 2,
+        "raw_addr": "0xbf800400",
+        "phys_addr": "0x3f800400",
+        "size": 384,
+        "cmif_offset": "0x1c180",
+        "mode": "ignored",
+        "file_offset": null,
+        "rom_source": null
+      },
+      {
+        "index": 3,
+        "raw_addr": "0x82780000",
+        "phys_addr": "0x2780000",
+        "size": 96776,
+        "cmif_offset": "0x1c300",
+        "mode": "rom-copy",
+        "file_offset": null,
+        "rom_source": "0xe3e5c300"
+      },
+      {
+        "index": 4,
+        "raw_addr": "0xbf800800",
+        "phys_addr": "0x3f800800",
+        "size": 400,
+        "cmif_offset": "0x33d10",
+        "mode": "ignored",
+        "file_offset": null,
+        "rom_source": null
+      },
+      {
+        "index": 5,
+        "raw_addr": "0x10e7000",
+        "phys_addr": "0x10e7000",
+        "size": 140888,
+        "cmif_offset": "0x33ea0",
+        "mode": "rom-copy",
+        "file_offset": null,
+        "rom_source": "0xe3e73ea0"
+      }
+    ]
+  },
+  "resident": {
+    "start": "0x3ad000",
+    "bss_end": "0x3adb60",
+    "copy_bytes": 2912,
+    "copy_words": 728,
+    "runtime_bytes": 2764,
+    "rt_stored_bytes": 2760,
+    "bss_zeroed_bytes": 152,
+    "init_entry": "0x3ad629"
+  },
+  "heap": {
+    "start": "0x2ac788",
+    "original_end": "0x3ae988",
+    "new_end": "0x3ad000",
+    "new_length": "0x100878"
+  },
+  "bridge": {
+    "entry_stub_offset": "0x0",
+    "relocated_boot_offset": "0x38",
+    "helper_offset": "0x2a0",
+    "veneer_offset": "0x270",
+    "fingerprint_offset": null,
+    "runtime_offset": "0x338",
+    "stock_dcache_clean": "0xe072b0c5",
+    "stock_icache_inv": "0xe072b199",
+    "stock_memcpy_aligned": "0xe072deb0",
+    "stock_memclr": "0xe072dff1",
+    "stock_l2_clean": "0xe011e6fd",
+    "stock_init_hook": "0xe0100287"
+  },
+  "files": [
+    {
+      "file": "AUTOEXEC.BIN",
+      "size": 3584,
+      "sha256": "75cb160eb9d2e12b51d57d7afd8207b4adc2db36f3f073d3e375ed93cd579d2d"
+    }
+  ]
+}

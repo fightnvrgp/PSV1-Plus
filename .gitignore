@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+build/
+dist/
+*.BIN
+*.bin
+*.FIR
+*.fir
+*.zip
+PSV11200-decrypted/
+PSV1_src/
+PSV1_work/

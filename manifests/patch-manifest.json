@@ -1,0 +1,330 @@
+{
+  "resident": "0x3ad000",
+  "init_entry": "0x3ad629",
+  "engine_bytes": 1936,
+  "rom_l1_range": "0xE0000000..0xE1FFFFFF",
+  "l1_mirror_entries": 32,
+  "value_pool_bytes": 88,
+  "num_patches": 46,
+  "num_4k_pages": 16,
+  "num_1mb_sections": 6,
+  "rom_4k_pages": [
+    "0xe043d000",
+    "0xe0470000",
+    "0xe04a4000",
+    "0xe04d0000",
+    "0xe04fc000",
+    "0xe04fd000",
+    "0xe069b000",
+    "0xe06d3000",
+    "0xe07b6000",
+    "0xe07fe000",
+    "0xe0855000",
+    "0xe0895000",
+    "0xe08a0000",
+    "0xe190b000",
+    "0xe1916000",
+    "0xe1bb0000"
+  ],
+  "rom_1mb_sections": [
+    "0xe0400000",
+    "0xe0600000",
+    "0xe0700000",
+    "0xe0800000",
+    "0xe1900000",
+    "0xe1b00000"
+  ],
+  "pointers": {
+    "patches_table": "0x3ad7e8",
+    "num_patches": "0x3ada10",
+    "num_4k_pages": "0x3ada14",
+    "num_1mb_sections": "0x3ada18",
+    "pages_table": "0x3ada1c",
+    "sections_table": "0x3ada9c",
+    "sync_state": "0x3adad0",
+    "l1_mirror": "0x3adad8"
+  },
+  "bss_end_used": "0x3adb58",
+  "bss_clean_end": "0x3adb60",
+  "runtime_flush_bytes": 2912,
+  "flash_ram_sync_enabled": true,
+  "heap_end": "0x3ae988",
+  "patches": [
+    {
+      "addr": "0xe047006e",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[0]"
+    },
+    {
+      "addr": "0xe047007a",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[1]"
+    },
+    {
+      "addr": "0xe08559d2",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[2]"
+    },
+    {
+      "addr": "0xe0855a84",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[3]"
+    },
+    {
+      "addr": "0xe07fedd2",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[4]"
+    },
+    {
+      "addr": "0xe07fee26",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[5]"
+    },
+    {
+      "addr": "0xe07fee32",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[6]"
+    },
+    {
+      "addr": "0xe07fee98",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[7]"
+    },
+    {
+      "addr": "0xe07feea6",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[8]"
+    },
+    {
+      "addr": "0xe043dd34",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[9]"
+    },
+    {
+      "addr": "0xe08a06dc",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[10]"
+    },
+    {
+      "addr": "0xe089572e",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[11]"
+    },
+    {
+      "addr": "0xe0895748",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[12]"
+    },
+    {
+      "addr": "0xe04a4a8e",
+      "old": "4ff4c052",
+      "new": "42f20012",
+      "desc": "original_flash[13]"
+    },
+    {
+      "addr": "0x30b1820",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[14]"
+    },
+    {
+      "addr": "0x30b1832",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[15]"
+    },
+    {
+      "addr": "0x30b184e",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[16]"
+    },
+    {
+      "addr": "0x30a812a",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[17]"
+    },
+    {
+      "addr": "0x30aea78",
+      "old": "4ff4c050",
+      "new": "42f20010",
+      "desc": "original_flash[18]"
+    },
+    {
+      "addr": "0xe04d0866",
+      "old": "dcf10bfa",
+      "new": "04e000bf",
+      "desc": "Grid (FUN_e04d0848): b #0xe04d0872 (skip both IsMovieRecording & MopGetAnytimeMovieStartState)"
+    },
+    {
+      "addr": "0xe04fcab0",
+      "old": "b0f1f9f8",
+      "new": "02e000bf",
+      "desc": "Level + Live IMU (FUN_e04fca4a): b #0xe04fcab8 (skip IsMovieRecordingOrBusy)"
+    },
+    {
+      "addr": "0xe04fd358",
+      "old": "aff1a5fc",
+      "new": "012010bd",
+      "desc": "Histogram LvInfo bit (FUN_e04fd31c): movs r0, #1; pop {r4, pc} (direct return 1)"
+    },
+    {
+      "addr": "0xe069be40",
+      "old": "10f031ff",
+      "new": "02e000bf",
+      "desc": "Histogram 0x84/0x85 (FUN_e069a082): b #0xe069be48 (skip IsMovieRecordingOrBusy)"
+    },
+    {
+      "addr": "0xe06d3bb6",
+      "old": "28f2f4fd",
+      "new": "18e000bf",
+      "desc": "Histogram live-update (PostPropertyToWinSys 0x8005000F): b #0xe06d3bea (do not drop during ShootType==2 movie rec)"
+    },
+    {
+      "addr": "0xe07b6046",
+      "old": "020f01d0",
+      "new": "000f01d1",
+      "desc": "ZebraOCC_UpdateDisplay: cmp.w fp, #0; bne #0xe07b604e (allow Still LV=1 & Movie LV=2)"
+    },
+    {
+      "addr": "0xe1bb0f70",
+      "old": "00010000",
+      "new": "0f010000",
+      "desc": "Menu DAT_e1bb0d44[46] FuncNo=0x134 Zebra Settings: mode_mask 0x0100 -> 0x010f (Still + Movie Creative)"
+    },
+    {
+      "addr": "0xe190b028",
+      "old": "38d18fe1",
+      "new": "18d18fe1",
+      "desc": "ZebraOnOff (0x188) arr4[g=0] bitmap -> 0xE18FD118"
+    },
+    {
+      "addr": "0xe190b038",
+      "old": "38d18fe1",
+      "new": "18d18fe1",
+      "desc": "ZebraOnOff (0x188) arr4[g=2] bitmap -> 0xE18FD118"
+    },
+    {
+      "addr": "0xe190b040",
+      "old": "38d18fe1",
+      "new": "18d18fe1",
+      "desc": "ZebraOnOff (0x188) arr4[g=3] bitmap -> 0xE18FD118"
+    },
+    {
+      "addr": "0xe190b048",
+      "old": "38d18fe1",
+      "new": "18d18fe1",
+      "desc": "ZebraOnOff (0x188) arr4[g=4] bitmap -> 0xE18FD118"
+    },
+    {
+      "addr": "0xe190b050",
+      "old": "38d18fe1",
+      "new": "18d18fe1",
+      "desc": "ZebraOnOff (0x188) arr4[g=5] bitmap -> 0xE18FD118"
+    },
+    {
+      "addr": "0xe190b09c",
+      "old": "38d18fe1",
+      "new": "14d18fe1",
+      "desc": "ZebraSelect (0x189) arr4[g=0] bitmap -> 0xE18FD114"
+    },
+    {
+      "addr": "0xe190b0ac",
+      "old": "38d18fe1",
+      "new": "14d18fe1",
+      "desc": "ZebraSelect (0x189) arr4[g=2] bitmap -> 0xE18FD114"
+    },
+    {
+      "addr": "0xe190b0b4",
+      "old": "38d18fe1",
+      "new": "14d18fe1",
+      "desc": "ZebraSelect (0x189) arr4[g=3] bitmap -> 0xE18FD114"
+    },
+    {
+      "addr": "0xe190b0bc",
+      "old": "38d18fe1",
+      "new": "14d18fe1",
+      "desc": "ZebraSelect (0x189) arr4[g=4] bitmap -> 0xE18FD114"
+    },
+    {
+      "addr": "0xe190b0c4",
+      "old": "38d18fe1",
+      "new": "14d18fe1",
+      "desc": "ZebraSelect (0x189) arr4[g=5] bitmap -> 0xE18FD114"
+    },
+    {
+      "addr": "0xe1916254",
+      "old": "0cd18fe1",
+      "new": "20d18fe1",
+      "desc": "Zebra1Level (0x10000b9) arr4[g=0] bitmap -> 0xE18FD120"
+    },
+    {
+      "addr": "0xe1916264",
+      "old": "0cd18fe1",
+      "new": "20d18fe1",
+      "desc": "Zebra1Level (0x10000b9) arr4[g=2] bitmap -> 0xE18FD120"
+    },
+    {
+      "addr": "0xe191626c",
+      "old": "0cd18fe1",
+      "new": "20d18fe1",
+      "desc": "Zebra1Level (0x10000b9) arr4[g=3] bitmap -> 0xE18FD120"
+    },
+    {
+      "addr": "0xe1916274",
+      "old": "0cd18fe1",
+      "new": "20d18fe1",
+      "desc": "Zebra1Level (0x10000b9) arr4[g=4] bitmap -> 0xE18FD120"
+    },
+    {
+      "addr": "0xe191627c",
+      "old": "0cd18fe1",
+      "new": "20d18fe1",
+      "desc": "Zebra1Level (0x10000b9) arr4[g=5] bitmap -> 0xE18FD120"
+    },
+    {
+      "addr": "0xe19162c8",
+      "old": "0cd18fe1",
+      "new": "20d18fe1",
+      "desc": "Zebra2Level (0x10000ba) arr4[g=0] bitmap -> 0xE18FD120"
+    },
+    {
+      "addr": "0xe19162d8",
+      "old": "0cd18fe1",
+      "new": "20d18fe1",
+      "desc": "Zebra2Level (0x10000ba) arr4[g=2] bitmap -> 0xE18FD120"
+    },
+    {
+      "addr": "0xe19162e0",
+      "old": "0cd18fe1",
+      "new": "20d18fe1",
+      "desc": "Zebra2Level (0x10000ba) arr4[g=3] bitmap -> 0xE18FD120"
+    },
+    {
+      "addr": "0xe19162e8",
+      "old": "0cd18fe1",
+      "new": "20d18fe1",
+      "desc": "Zebra2Level (0x10000ba) arr4[g=4] bitmap -> 0xE18FD120"
+    },
+    {
+      "addr": "0xe19162f0",
+      "old": "0cd18fe1",
+      "new": "20d18fe1",
+      "desc": "Zebra2Level (0x10000ba) arr4[g=5] bitmap -> 0xE18FD120"
+    }
+  ]
+}
